@@ -4,6 +4,8 @@ Nintendo Switch 移植版 **战火兄弟连 2：全球前线 HD**（Android 1.0.
 
 ## 本版内容
 
+- 压缩包内只有 `bia2_nx.nro` 启动器，不包含 NSP；运行 NRO 会安装内嵌的 32 位程序
+
 - 32 位引擎运行在 libnx32 + Mesa 20.1（nouveau）上
 - GLES 1.1 固定管线、ATC→RGBA 纹理回退、800×480→窗口缩放
 - 片头动画 `intro.mjpeg`（由游戏自带 `intro.mp4` 转换）
@@ -26,3 +28,4 @@ Nintendo Switch 移植版 **战火兄弟连 2：全球前线 HD**（Android 1.0.
 - 本项目与 Gameloft / Nintendo 无关。
 
 完整构建与按键说明见仓库中的 `README.zh-CN.md`。
+
