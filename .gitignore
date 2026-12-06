@@ -1,0 +1,37 @@
+# build output
+build/
+launcher/build/
+launcher/romfs/
+dist/
+*.nsp
+*.nro
+*.elf
+*.nacp
+*.o
+*.d
+*.zip
+
+# game content / input media
+gameloft/
+*.apk
+*.ipa
+*.mp4
+*.mov
+intro.mjpeg
+intro_frame*.png
+*.tmp.so
+libbia2.so
+
+# local test artifacts
+eden_shot*.png
+eden_settings*.png
+eden_menu.png
+__pycache__/
+*.log
+
+launcher/icon.jpg
+
+2026*.jpg
+NUL
+*.build
+
