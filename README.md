@@ -1,3 +1,5 @@
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 # Brothers in Arms 2: Global Front HD — Nintendo Switch (v1.0.0)
 
 An unofficial port of Gameloft's *Brothers in Arms 2: Global Front HD*
@@ -137,6 +139,7 @@ The points are the PS Vita port's measured ones; edit the macros at the top of
 
 The game and all its assets belong to Gameloft / Gearbox Software. This
 repository contains none of them; the port's own code is MIT.
+
 
 
 

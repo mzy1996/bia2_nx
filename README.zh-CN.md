@@ -1,3 +1,5 @@
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 # 战火兄弟连 2：全球前线 HD — Nintendo Switch（v1.0.0）
 
 Gameloft《Brothers in Arms 2: Global Front HD》（Android **armeabi-v7a**，
@@ -147,6 +149,7 @@ python tools/gen_gl_keep.py <libbia2.so> source/bia2_gl_keep.c
 
 《Brothers in Arms 2: Global Front》及其全部素材版权归 Gameloft /
 Gearbox Software 所有。本仓库不包含其中任何部分；移植层自身代码为 MIT。
+
 
 
 
